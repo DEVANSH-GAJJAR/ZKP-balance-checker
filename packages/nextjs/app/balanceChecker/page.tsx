@@ -13,8 +13,8 @@ export default function BalanceChecker() {
   const [signer, setSigner] = useState<ethers.Signer | null>(null);
   const [loading, setLoading] = useState<boolean>(false);
   const [error, setError] = useState<string | null>(null);
+  //replaced
 
-  // Replace with your deployed contract address on Arbitrum Stylus
   const CONTRACT_ADDRESS = "0xda52b25ddB0e3B9CC393b0690Ac62245Ac772527";
   const CONTRACT_ABI = [
     {
