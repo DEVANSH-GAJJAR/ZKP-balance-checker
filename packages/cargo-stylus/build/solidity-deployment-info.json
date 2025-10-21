@@ -1,7 +1,8 @@
 {
-  "network": "nitro-dev",
-  "contract_address": "0xda52b25ddB0e3B9CC393b0690Ac62245Ac772527",
-  "transaction_hash": "0x257e0d7bd91761d91f7e58a3a4ffc41a3fb1c76fc1b9288b0907fff1b7066bd0",
-  "rpc_url": "http://127.0.0.1:8547",
-  "deployment_time": "2025-07-31T05:34:18Z"
+  "network": "arbitrum-sepolia",
+  "deployer_address": "0xB8cd8B3652D4d8f783b103460Aa5061F13086764",
+  "contract_address": "0xC1fD0F30019ECa3cE8Cafc1321DeEC6a95838767",
+  "transaction_hash": "0x436ef67d7a90a0336283ada548b1b8f5901052c2d32a215b2e335c8ed1095b47",
+  "rpc_url": "https://sepolia-rollup.arbitrum.io/rpc",
+  "deployment_time": "2025-10-21T09:20:01Z"
 }

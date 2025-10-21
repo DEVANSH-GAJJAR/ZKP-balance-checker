@@ -14,7 +14,7 @@ export default function PasswordVerifier() {
   const [loading, setLoading] = useState<boolean>(false);
   const [error, setError] = useState<string | null>(null);
 
-  // Replace with your deployed contract address on Arbitrum Stylus
+  //replaced
   const CONTRACT_ADDRESS = "0xda52b25ddB0e3B9CC393b0690Ac62245Ac772527";
   const CONTRACT_ABI = [
     {
